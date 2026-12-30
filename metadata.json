@@ -1,0 +1,6 @@
+{
+  "name": "Custom Sneaker Cleaning & Restoration",
+  "description": "Kalkulator harga cuci sepatu, pencatatan pesanan Supabase, pengiriman WhatsApp, dan riwayat status pesanan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
